@@ -1,0 +1,6 @@
+{
+  "name": "Little Knights Chess",
+  "description": "A playful starter chess training game for 6-year-olds and parents, featuring storybook piece characters, six hands-on mini-games, and friendly co-play matches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
